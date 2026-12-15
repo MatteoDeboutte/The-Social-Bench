@@ -16,7 +16,7 @@
 
 * User testing wave 1 (N=4)
   * [Protocol](../reports%20and%20protocols/definition_wave1_protocol.pdf)
-  * [Rapport](url)
+  * [Rapport](../reports%20and%20protocols/definition_wave1_rapport.pdf)
     
 * User testing wave 2 (N=x)
   * [Protocol](url)

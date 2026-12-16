@@ -37,29 +37,34 @@ Hieronder volgen de kerninzichten per onderzoeksluik.
 * **Impact van een praatje:** 62% geeft aan dat *een praatje kunnen maken* helpt tegen eenzaamheid. Mensen die vaker vreemden, buren of winkelpersoneel begroeten, rapporteren aanzienlijk minder eenzaamheid.
 * **Psychologische drempel:** Hoewel 46% het gezellig vindt als een onbekende een gesprek aanknoopt, vrezen mensen vooraf voor afwijzing of het overtreden van sociale regels.
 
-### 2. Interviews: bereidheid is er, maar signalen ontbreken
+### 2. Benchmark: vorm trekt aandacht, maar garandeert geen gesprek
+De analyse van 14 benchmarks bracht vijf belangrijke ontwerpstrategieën naar voren:
+* **Opvallende en interactieve vorm** (*Modified Social Bench*, *Balance Bench*, *LOOP Light*): trekt aandacht en wekt nieuwsgierigheid, maar kan ten koste gaan van zitcomfort en toegankelijkheid.
+* **Expliciete uitnodiging** (*Happy to Chat*, *Bellegemse Babbelbanken*): maakt de sociale bedoeling duidelijk, maar biedt weinig actieve interactie en valt niet altijd op.
+* **Flexibele persoonlijke ruimte** (*Sit and Connect*): laat gebruikers zelf hun afstand bepalen, maar kan minder intuïtief zijn en extra onderhoud vereisen.
+* **Herkenbare en toegankelijke uitstraling** (*Warme William*): creëert een vriendelijke, uitnodigende omgeving zonder technologie, maar stimuleert niet noodzakelijk actieve interactie.
+* **Onverwachter interactie** (*Recharge*): wekt nieuwsgierigheid door een verrassende handeling, maar is afhankelijk van technologie en stimuleert niet rechtstreeks gesprekken.
 
+### 3. Interviews: bereidheid is er, maar signalen ontbreken
 Uit de verkennende interviews ($N=3$) blijkt dat de respondenten overwegend positief staan tegenover spontane gesprekken met onbekenden. Toch nemen ze niet altijd zelf het initiatief. Vooral onzekerheid over de bereidheid van de ander en het ontbreken van een natuurlijke gespreksaanleiding vormen mogelijke drempels.
 
 De interviews leverden vijf kerninzichten op:
-
-| Thema | Kerninzicht uit de interviews |
-| :--- | :--- |
-| **Waarde van contact** | Korte, laagdrempelige babbels (bv. over het weer) worden als aangenaam ervaren. |
-| **Grootste drempel** | Onzekerheid of de ander openstaat voor contact, angst om te storen en afleiding (smartphone, haast). |
-| **Stimulerende factoren** | Oogcontact, een glimlach, een ontspannen tempo en een gedeelde aanleiding (wandelen, wachten). |
-| **Rol van de omgeving** | Zitbanken bieden tijd en gelegenheid, vooral in een verzorgde en uitnodigende omgeving. |
-| **Vrijheid** | De behoefte aan contact verschilt per moment. Alleen kunnen zitten zonder druk blijft essentieel. |
+* **Waarde van contact**: Korte, laagdrempelige babbels (bv. over het weer) worden als aangenaam ervaren.
+* **Grootste drempel**: Onzekerheid of de ander openstaat voor contact, angst om te storen en afleiding (smartphone, haast).
+* **Stimulerende factoren**: Oogcontact, een glimlach, een ontspannen tempo en een gedeelde aanleiding (wandelen, wachten).
+* **Rol van de omgeving**: Zitbanken bieden tijd en gelegenheid, vooral in een verzorgde en uitnodigende omgeving.
+* **Vrijheid**: De behoefte aan contact verschilt per moment. Alleen kunnen zitten zonder druk blijft essentieel.
 
 Op basis van deze inzichten werd de persona **Marie Peeters** (68 jaar, gepensioneerd, woont alleen in Brugge) opgesteld: zij wandelt graag alleen, staat open voor een spontane babbel, maar wil zeker weten dat ze niemand stoort en zelf kunnen kiezen tussen rust en gezelschap.
 
 ![Persona Marie Peeters](../img/persona_marie_peeters.png)
 
-### 3. Benchmark: vorm trekt aandacht, maar garandeert geen gesprek
-De analyse van 12 benchmarks toonde drie strategieën:
-* **Opvallende of interactieve vorm** (*Modified Social Bench*, *Balance Bench*, *LOOP Light*): trekt aandacht en wekt nieuwsgierigheid, maar gaat vaak ten koste van zitcomfort en toegankelijkheid.
-* **Expliciete boodschap** (*Happy to Chat*, *Bellegemse Babbelbanken*): verlaagt de drempel, maar is statisch en valt niet altijd op in het straatbeeld.
-* **Flexibele afstand** (*Sit and Connect*): geeft controle over persoonlijke ruimte, maar vraagt onderhoud en is niet altijd intuïtief.
+### 4. Enquête: intresse in sociaal contact, maar drempels blijven bestaan
+De enquête (N=23) bracht vier belangrijke inzichten naar voren:
+* **Bereidheid tot sociaal contact**: mensen staan deels open voor spontane gesprekken, maar nemen minder snel zelf het initiatief.
+* **Sociale drempels**: onzekerheid over de bereidheid van anderen en angst voor ongewenst contact kunnen spontane gesprekken bemoeilijken.
+* **Stimulerende factoren**: een uitnodigende uitstraling en duidelijke sociale signalen kunnen de drempel tot contact verlagen.
+* **Houding tegenover het concept**: de interactieve bank wordt overwegend positief beoordeeld, maar de bereidheid om er daadwerkelijk gebruik van te maken is minder uitgesproken.
 
 ## Conclusies & implicaties
 

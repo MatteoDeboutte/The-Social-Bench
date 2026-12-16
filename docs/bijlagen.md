@@ -4,17 +4,17 @@
 
 ## Discovery
 
-* Literatuuronderzoek (N=x)
-  * [Protocol](url)
-  * [Rapport](url)
+* Literatuuronderzoek (N=6)
+  * [Protocol](../reports%20and%20protocols/Protocol_Discovery_Literatuuronderzoek.pdf)
+  * [Rapport](../reports%20and%20protocols/Rapport_Discovery_Literatuuronderzoek.pdf)
     
-* Benchmarkonderzoek (N=x)
-  * [Protocol](url)
-  * [Rapport](url)
+* Benchmarkonderzoek (N=14)
+  * [Protocol](../reports%20and%20protocols/Protocol_Discovery_Benchmarkonderzoek.pdf)
+  * [Rapport](../reports%20and%20protocols/Rapport_Discovery_Benchmarkonderzoek.pdf)
 
-* Interviews (N=x)
-  * [Protocol](url)
-  * [Rapport](url)
+* Interviews (N=3)
+  * [Protocol](../reports%20and%20protocols/Protocol_Discovery_Interviews.pdf)
+  * [Rapport](../reports%20and%20protocols/Rapport_Discovery_Interviews.pdf)
     
 ## Definition
 

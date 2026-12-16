@@ -68,18 +68,18 @@ De enquête (N=23) bracht vier belangrijke inzichten naar voren:
 
 ## Conclusies & implicaties
 
-Uit de Discovery-fase werd het initiële concept **The Social Bench** geboren: een comfortabele, interactieve parkbank die met een duidelijk lichtsignaal (groen = open voor contact, rood = even op mezelf) en een *conversation starter* de onzekerheid wegneemt en spontane gesprekken stimuleert.
+De Discovery-fase toont aan dat spontane sociale contacten positief kunnen worden ervaren, maar niet vanzelfsprekend ontstaan. Vooral onzekerheid over de bereidheid van anderen, het ontbreken van een natuurlijke gespreksaanleiding en de behoefte aan persoonlijke ruimte vormen belangrijke aandachtspunten.
+
+De onderzoeken wijzen op drie centrale ontwerpprincipes:
+
+* **Duidelijke sociale signalen**: gebruikers moeten kunnen inschatten of iemand openstaat voor contact.
+* **Natuurlijke gespreksaanleiding**: een gedeelde ervaring of subtiele interactie kan het beginnen van een gesprek vergemakkelijken.
+* **Vrijwilligheid en comfort**: gebruikers moeten zelf kunnen bepalen wanneer ze contact zoeken, zonder sociale druk te ervaren.
+
+Vanuit deze inzichten ontstond het initiële concept The Social Bench: een interactieve zitbank die via groene en rode lichtsignalen de bereidheid tot contact zichtbaar maakt en met een conversation starter spontane gesprekken probeert te stimuleren.
 
 ![Initieel concept The Social Bench](../img/discovery_concept_render.png)
 
-### Kritische bijsturing & brug naar Definition
-Op basis van de juryfeedback na de Discovery-pitch en een kritische teamsessie werden enkele belangrijke koerswijzigingen vastgelegd voor de volgende fase:
-
-1. **Schrappen van de *Social Radar*-app:** In de eerste pitch werd een begeleidende app voorgesteld om vrije/groene banken op een kaart te zien. Deze werd bewust geschrapt: de app bood weinig gebruiksvriendelijkheid en meerwaarde tegenover de hoge technische complexiteit (internetconnectiviteit), was onvoldoende onderbouwd door vooronderzoek en leidde af van het echte doel — directe, schermvrije ontmoetingen in de publieke ruimte.
-2. **Focuspunten uit de juryfeedback:** De jury waardeerde het grondige onderzoek en het frisse concept, maar stelde cruciale vragen die de kern vormen van onze [Definition-fase](definition.md):
-   * *Wat is de concrete meerwaarde van de bank en stellen mensen zich effectief open op een publieke bank?*
-   * *Hoe maken we de conversation starter écht overtuigend?*
-   * *Wat gebeurt er wanneer de technologie faalt of verkeerd begrepen wordt?*
-3. **Eerste ontwerpeisen:** De kernvoorwaarden uit Discovery (vrijblijvendheid, duidelijke sociale signalen, intuïtief gebruik zonder handleiding, comfort en respect voor persoonlijke grenzen) zijn vertaald naar de initiële eisen in de [design requirements](design_requirements.md).
+Eerste ontwerpeisen: De belangrijkste inzichten uit Discovery werden vertaald naar initiële ontwerpeisen, met aandacht voor vrijwillige interactie, duidelijke sociale signalen, intuïtief gebruik, zitcomfort en respect voor persoonlijke grenzen. Deze vormen de basis voor de verdere ontwikkeling in Definition.Deze zijn terug te vinden in de [design requirements](design_requirements.md).
 
 [← Methodologie](methodologie.md) · [Definition →](definition.md)

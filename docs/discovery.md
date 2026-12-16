@@ -2,7 +2,7 @@
 
 # Discovery
 
-De Discovery-fase werd individueel uitgevoerd door Matteo Deboutte binnen het thema **WarmTech** (*technologie als facilitator van menselijke relaties*). Na de conceptselectie sloot Leander aan om het geselecteerde concept *The Social Bench* samen verder uit te werken in de Definition-fase.
+De Discovery-fase werd individueel uitgevoerd door Matteo Deboutte binnen het thema WarmTech (*technologie als facilitator van menselijke relaties*). Na de conceptselectie sloot Leander aan om het geselecteerde concept *The Social Bench* samen verder uit te werken in de Definition-fase.
 
 ## Doelstellingen
 
@@ -18,38 +18,38 @@ Om deze hoofdvraag te beantwoorden, werden volgende deelvragen onderzocht:
 
 ## Materiaal & methoden
 
-Om een volledig beeld te krijgen van zowel theorie, gebruikerservaringen als de markt, werden vier complementaire onderzoeksmethoden gecombineerd. De volledige onderzoeksopzet, discussiegidsen en ondertekende *informed consents* zijn terug te vinden in het [Discovery-protocol](../reports%20and%20protocols/protocol_deel_1_discovery.pdf) (zie ook [Bijlagen](bijlagen.md)).
+Om een volledig beeld te krijgen van zowel theorie, gebruikerservaringen als de markt, werden vier onderzoeksmethoden gebruikt. De protocollen en rapporten zijn terug te vinden in de [Bijlagen](bijlagen.md).
 
 | Methode | Periode | Steekproef | Focus & aanpak |
 | :--- | :--- | :--- | :--- |
-| **Literatuurstudie** | 19/09 – 18/10 | $N = 6$ bronnen | Analyse van Vlaamse eenzaamheidscijfers (KU Leuven/VUB/Thomas More), psychologie van contact met vreemden en richtlijnen voor openbare ruimte (RIVM). |
-| **Diepte-interviews** | 10/10 – 24/10 | $N = 3$ respondenten | Semigestructureerde interviews (± 30 min) met variatie in leeftijd en profiel: Liesbet (leerkracht), Ginette (gepensioneerde) en Jeroen (administratief bediende). |
-| **Observatie** | 19/10 – 25/10 | $N = 10$ passanten | Niet-participatieve observatie aan een publieke zitbank met 3 categorieën: voorbijlopen, glimlachen/knikken en een kort gesprek aangaan. |
-| **Benchmarking** | 19/09 – 18/10 | $N = 12$ producten | Vergelijkende analyse van sterktes en zwaktes van bestaande sociale banken en straatmeubilair (o.a. *Happy to Chat*, *Balance Bench*, *Sit and Connect*, *Bellegemse Babbelbanken*, *LOOP Light*). |
+| **Literatuurstudie** | 19/09 – 18/10 | $N = 6$ bronnen | Analyse van eenzaamheid, sociale verbondenheid, spontane interacties tussen onbekenden en de invloed van publieke ruimtes op sociaal contact. |
+| **Benchmarking** | 19/09 – 18/10 | $N = 14$ producten | Vergelijkende analyse van bestaande sociale zitbanken en interactieve objecten, waaronder *Happy to Chat*, *Balance Bench*, *Warme William* en *Recharge*. |
+| **Interviews** | 10/10 – 24/10 | $N = 3$ respondenten | Interviews (± 30 min) met respondenten van verschillende leeftijden en achtergronden. Onderzoek naar sociale behoeften, gespreksdrempels en spontane contacten in publieke ruimtes. |
+| **Enquête** | 14/11 – 28/11 | $N = 23$ respondenten | Digitale enquête via Google Forms naar wandelgedrag, bereidheid tot sociaal contact en drempels bij het aanspreken van onbekenden. |
+
 
 ## Resultaten
 
-De gedetailleerde uitwerking, bronvermeldingen en ruwe analyses zijn opgenomen in het [Discovery-rapport](../reports%20and%20protocols/rapport_deel_1_discovery.pdf). Hieronder volgen de kerninzichten per onderzoeksluik.
+Hieronder volgen de kerninzichten per onderzoeksluik.
 
 ### 1. Literatuurstudie: kleine contacten maken een groot verschil
 * **Brede doelgroep:** Eenzaamheid treft niet enkel ouderen (35% bij 75-plussers), maar is zelfs het hoogst bij jongvolwassenen van 18–24 jaar (57% soms tot vaak eenzaam) (De Witte et al., 2024).
 * **Impact van een praatje:** 62% geeft aan dat *een praatje kunnen maken* helpt tegen eenzaamheid. Mensen die vaker vreemden, buren of winkelpersoneel begroeten, rapporteren aanzienlijk minder eenzaamheid.
 * **Psychologische drempel:** Hoewel 46% het gezellig vindt als een onbekende een gesprek aanknoopt, vrezen mensen vooraf voor afwijzing of het overtreden van sociale regels.
 
-![Eenzaamheid in Vlaanderen en wat helpt](../img/discovery_literatuur_grafieken.png)
+### 2. Interviews: bereidheid is er, maar signalen ontbreken
 
-### 2. Interviews & observatie: bereidheid is er, maar signalen ontbreken
-Uit de observatie aan een publieke zitbank ($N=10$) bleek dat **70% (7/10)** gewoon voorbijliep, **20% (2/10)** glimlachte of knikte, en slechts **10% (1/10)** een kort gesprek aanging. Gedeelde aanwezigheid leidt dus niet vanzelf tot interactie.
+Uit de verkennende interviews ($N=3$) blijkt dat de respondenten overwegend positief staan tegenover spontane gesprekken met onbekenden. Toch nemen ze niet altijd zelf het initiatief. Vooral onzekerheid over de bereidheid van de ander en het ontbreken van een natuurlijke gespreksaanleiding vormen mogelijke drempels.
 
-De interviews ($N=3$) verklaarden waarom en leverden vijf kerninzichten op:
+De interviews leverden vijf kerninzichten op:
 
 | Thema | Kerninzicht uit de interviews |
 | :--- | :--- |
-| **Waarde van contact** | Korte, laagdrempelige babbels (bv. over het weer) worden als zeer aangenaam ervaren. |
+| **Waarde van contact** | Korte, laagdrempelige babbels (bv. over het weer) worden als aangenaam ervaren. |
 | **Grootste drempel** | Onzekerheid of de ander openstaat voor contact, angst om te storen en afleiding (smartphone, haast). |
 | **Stimulerende factoren** | Oogcontact, een glimlach, een ontspannen tempo en een gedeelde aanleiding (wandelen, wachten). |
-| **Rol van de omgeving** | Zitbanken bieden tijd en gelegenheid, mits de omgeving verzorgd en uitnodigend is. |
-| **Vrijheid** | De behoefte aan contact is momentgebonden; alleen kunnen zitten zonder druk blijft essentieel. |
+| **Rol van de omgeving** | Zitbanken bieden tijd en gelegenheid, vooral in een verzorgde en uitnodigende omgeving. |
+| **Vrijheid** | De behoefte aan contact verschilt per moment. Alleen kunnen zitten zonder druk blijft essentieel. |
 
 Op basis van deze inzichten werd de persona **Marie Peeters** (68 jaar, gepensioneerd, woont alleen in Brugge) opgesteld: zij wandelt graag alleen, staat open voor een spontane babbel, maar wil zeker weten dat ze niemand stoort en zelf kunnen kiezen tussen rust en gezelschap.
 

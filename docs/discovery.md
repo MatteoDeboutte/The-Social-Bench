@@ -30,7 +30,7 @@ Om een volledig beeld te krijgen van zowel theorie, gebruikerservaringen als de 
 
 ## Resultaten
 
-Hieronder volgen de kerninzichten per onderzoeksluik.
+Hieronder volgen de kerninzichten per onderzoeksmethode.
 
 ### 1. Literatuurstudie: kleine contacten maken een groot verschil
 * **Brede doelgroep:** Eenzaamheid treft niet enkel ouderen (35% bij 75-plussers), maar is zelfs het hoogst bij jongvolwassenen van 18–24 jaar (57% soms tot vaak eenzaam) (De Witte et al., 2024).
@@ -80,6 +80,6 @@ Vanuit deze inzichten ontstond het initiële concept The Social Bench: een inter
 
 ![Initieel concept The Social Bench](../img/discovery_concept_render.png)
 
-Eerste ontwerpeisen: De belangrijkste inzichten uit Discovery werden vertaald naar initiële ontwerpeisen, met aandacht voor vrijwillige interactie, duidelijke sociale signalen, intuïtief gebruik, zitcomfort en respect voor persoonlijke grenzen. Deze vormen de basis voor de verdere ontwikkeling in Definition.Deze zijn terug te vinden in de [design requirements](design_requirements.md).
+De belangrijkste inzichten uit Discovery werden vertaald naar initiële ontwerpeisen, met aandacht voor vrijwillige interactie, duidelijke sociale signalen, intuïtief gebruik, zitcomfort en respect voor persoonlijke grenzen. Deze vormen de basis voor de verdere ontwikkeling in Definition.Deze zijn terug te vinden in de [design requirements](design_requirements.md).
 
 [← Methodologie](methodologie.md) · [Definition →](definition.md)

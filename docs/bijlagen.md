@@ -26,7 +26,7 @@
   * [Protocol](../reports%20and%20protocols/definition_wave1_protocol.pdf)
   * [Rapport](../reports%20and%20protocols/definition_wave1_rapport.pdf)
     
-* User testing wave 2 (N=80)
+* User testing wave 2 (enquête N=23; observatie per concept N=40)
   * [Protocol](../reports%20and%20protocols/Protocol_Definition_Wave2.pdf)
   * [Rapport](../reports%20and%20protocols/Rapport_Definition_Wave2.pdf)
 

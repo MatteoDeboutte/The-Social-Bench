@@ -1,9 +1,6 @@
 [← Terug naar hoofdpagina](../README.md)
 
 # Discovery
-
-De Discovery-fase werd individueel uitgevoerd door Matteo Deboutte binnen het thema WarmTech (*technologie als facilitator van menselijke relaties*). Na de conceptselectie sloot Leander aan om het geselecteerde concept *The Social Bench* samen verder uit te werken in de Definition-fase.
-
 ## Doelstellingen
 
 Het doel van deze fase was om de probleemruimte rond **eenzaamheid en spontane sociale interactie in de publieke ruimte** in kaart te brengen en onderbouwde ontwerpkansen te identificeren. Centraal stond de hoofdvraag:

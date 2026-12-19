@@ -23,8 +23,8 @@
 ## Definition
 
 * User testing wave 1 (N=4)
-  * [Protocol](../reports%20and%20protocols/definition_wave1_protocol.pdf)
-  * [Rapport](../reports%20and%20protocols/definition_wave1_rapport.pdf)
+  * [Protocol](../reports%20and%20protocols/Protocol_Definition_Wave1.pdf)
+  * [Rapport](../reports%20and%20protocols/Rapport_Definition_Wave1.pdf)
     
 * User testing wave 2 (enquête N=23; observatie per concept N=40)
   * [Protocol](../reports%20and%20protocols/Protocol_Definition_Wave2.pdf)

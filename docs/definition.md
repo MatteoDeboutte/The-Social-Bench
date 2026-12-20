@@ -84,8 +84,8 @@ Ter afronding van de Definition-fase werd het oorspronkelijke concept met de ge�
 Dit aangepaste concept brengt de belangrijkste inzichten uit beide testwaves samen en vormt de basis voor de verdere technische uitwerking.
 
 <p align="left">
-  <img src="../img/render-definition.png" width="45%">
-  <img src="../img/Storyboard2.jpg" width="45%">
+  <img src="../img/render-definition.png" height="150">
+  <img src="../img/Storyboard2.jpg" height="150">
 </p>
 
 [← Discovery](discovery.md) · [Conclusie →](conclusie.md)   

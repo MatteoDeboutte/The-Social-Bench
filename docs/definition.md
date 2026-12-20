@@ -25,10 +25,7 @@ De fase bestond uit twee testwaves. De eerste richtte zich op het gesprek zelf; 
 | **Wave 2A – Conceptbevraging** | November 2026 | N = 23 respondenten | Digitale enquête waarin vijf principes op een schaal van 1 tot 5 werden beoordeeld: lichtsignalen, interactief display, projectie, geluid en uitnodigend object. |
 | **Wave 2B – Visuele observatie** | 03/12/2026 | N = 80 passanten (40 per opstelling) | Vergelijking van een lasergesneden houten teddybeer en een groene LED-strip op een publieke bank nabij het winkelcentrum in Kortrijk. De twee eenvoudige prototypes zijn te zien op de afbeeldingen hieronder. |
 
-<p align="center">
-  <img src="../img/Wave2-beer.jpeg" height="250%">
-  <img src="../img/Wave2-led.jpeg" height="250%">
-</p>
+<img src="../img/wave2-fotos.png" width="1000">
 
 ### Wave 1: Gespreksstarters
 

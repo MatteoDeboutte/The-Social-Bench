@@ -2,22 +2,14 @@
 
 # Kritische reflectie
 
-## Proces en ontwerpkeuzes
-Het eerste semester werd gekenmerkt door een duidelijke evolutie van probleemverkenning naar conceptvalidatie. De overgang van de individuele Discovery-fase (Matteo) naar de gezamenlijke Definition-fase (met Leander) bracht meteen een frisse, kritische blik op het oorspronkelijke concept. Een belangrijke eerste beslissing was het bewust schrappen van de *Social Radar*-app: hoewel dit in eerste instantie vernieuwend leek, bood een app te weinig meerwaarde tegenover de hoge technische complexiteit en leidde ze af van ons WarmTech-doel — directe, schermvrije ontmoetingen in de publieke ruimte.
+Tijdens het eerste semester werd *The Social Bench* ontwikkeld vanuit gebruikersonderzoek en verschillende praktijktesten. Hoewel deze aanpak waardevolle inzichten opleverde, zijn er ook enkele beperkingen die belangrijk zijn om mee te nemen naar de verdere ontwikkeling.
 
-De meest verrassende wending in het proces was de pivot van een volledige, interactieve parkbank naar een beertje als laagdrempelige, opzetbare drager en gesprekscatalysator. Deze verschuiving illustreert voor ons de meerwaarde van het principe *test like you're wrong*: door aannames daadwerkelijk in de publieke ruimte te toetsen, kwamen we tot een creatiever en haalbaarder concept dan we vooraf op papier hadden bedacht.
+Een eerste aandachtspunt is de beperkte omvang van het gebruikersonderzoek. Tijdens Wave 1 namen slechts vier personen deel aan de praktijktest. Bovendien gingen de deelnemers een gesprek aan met een onderzoeker, waardoor de situatie niet volledig overeenkwam met een spontane ontmoeting tussen onbekenden. De resultaten geven daardoor een eerste indicatie van de mogelijkheden van gespreksstarters, maar laten geen algemene conclusies toe over hun effectiviteit.
 
-## Validiteit van het onderzoek
-Een grote sterkte doorheen onze testen in Definition was dat we telkens veel en uiteenlopende respondenten hebben kunnen bereiken, wat de betrouwbaarheid van onze bevindingen ten goede komt. Waar de observatie in Discovery nog beperkt was (N=10), zorgden de opeenvolgende testgolven in Definition voor een veel rijker beeld.
+Ook tijdens Wave 2 waren er beperkingen. De observatie richtte zich uitsluitend op de zichtbare aandacht van voorbijgangers. Hoewel de LED-strip meer aandacht trok dan het teddybeerprototype, werd niet onderzocht of voorbijgangers de betekenis van het lichtsignaal begrepen of daadwerkelijk bereid waren om plaats te nemen. Daarnaast werden beide prototypes afzonderlijk getest, terwijl het uiteindelijke concept deze principes combineert.
 
-Toch zijn er duidelijke aandachtspunten rond de validiteit van onze veldtesten:
-* **Wave 1** verliep vlot en leverde heldere inzichten op over hoe mensen reageren op verschillende soorten *conversation starters*.
-* **Wave 2** bracht een duidelijke beperking van *low-fidelity* prototyping aan het licht: in een echte straatcontext bleek het moeilijk om enkel met een eenvoudig prototype duidelijk te communiceren wat het product precies doet en wat er van passanten verwacht wordt.
-* **Contextuele invloeden:** Omdat we passanten soms actief moesten aanspreken om het concept toe te lichten, week de situatie deels af van volledig spontaan gedrag. Daarnaast speelde ook de winterkou tijdens de buitentesten in Kortrijk een rol in de bereidheid om even plaats te nemen.
+Een ander aandachtspunt is de beperkte uitwerking van de prototypes. Door eenvoudige prototypes te gebruiken, konden verschillende ontwerpprincipes snel worden afgetoetst. Tegelijkertijd beïnvloedde dit mogelijk de reacties van deelnemers. Zo gaf het houten teddybeerprototype nog geen realistisch beeld van de uiteindelijke vormgeving, waarbij de volledige beer groen oplicht.
 
-## Samenwerking en vooruitblik naar semester 2
-De samenwerking tussen Matteo en Leander verliep doorheen de volledige Definition-fase erg vlot. Dankzij regelmatige, open communicatie en een duidelijke taakverdeling vulden we elkaar goed aan en bleef de werkdruk mooi in balans.
-
-In het tweede semester nemen we de lessen uit Wave 2 rechtstreeks mee. Door sneller te schakelen naar een verzorgder *medium- tot high-fidelity* prototype met sterke, intuïtieve *signifiers*, willen we in nieuwe gebruikerstesten onderzoeken of passanten het product ook volledig zelfstandig — zonder tussenkomst of uitleg van de onderzoekers — begrijpen en durven gebruiken.
+Ondanks deze beperkingen heeft het onderzoek geholpen om het oorspronkelijke concept gericht verder te ontwikkelen. De belangrijkste uitdaging voor het volgende semester is om na te gaan of de combinatie van de oplichtende teddybeer en de gespreksstarters daadwerkelijk bijdraagt aan meer sociale interactie in de publieke ruimte.
 
 [← Bill of Materials](bom.md) · [Noot inzake het gebruik van AI →](ai.md)

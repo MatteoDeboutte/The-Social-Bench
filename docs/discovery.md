@@ -77,6 +77,6 @@ Vanuit deze inzichten ontstond het initiële concept The Social Bench: een inter
 
 <img src="../img/discovery_concept_render.png" width="600">
 
-De belangrijkste inzichten uit Discovery werden vertaald naar initiële ontwerpeisen, met aandacht voor vrijwillige interactie, duidelijke sociale signalen, intuïtief gebruik, zitcomfort en respect voor persoonlijke grenzen. Deze vormen de basis voor de verdere ontwikkeling in Definition.Deze zijn terug te vinden in de [design requirements](design_requirements.md).
+De belangrijkste inzichten uit Discovery werden vertaald naar initiële ontwerpeisen, met aandacht voor vrijwillige interactie, duidelijke sociale signalen, intuïtief gebruik, zitcomfort en respect voor persoonlijke grenzen. Deze vormen de basis voor de verdere ontwikkeling in Definition. Deze zijn terug te vinden in de [design requirements](design_requirements.md).
 
 [← Methodologie](methodologie.md) · [Definition →](definition.md)

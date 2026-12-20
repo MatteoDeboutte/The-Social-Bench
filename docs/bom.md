@@ -2,9 +2,7 @@
 
 # Bill of materials
 
-Voor het functionele prototype in semester 2 werken we het geëvolueerde concept van **The Social Bench** uit als een weerbestendig, 3D-geprint beertje met geïntegreerde verlichting en gesproken *conversation starters*. De elektronica is bewust eenvoudig, modulair en schermvrij gehouden, zodat de focus blijft liggen op de sociale interactie en betrouwbaarheid in de buitenlucht.
-
-## Componentenoverzicht
+Onderstaande onderdelenlijst geeft een voorlopig overzicht van de componenten die nodig zijn voor de verdere uitwerking van het concept.
 
 | ID | Onderdeel | Aantal | Materiaal / uitvoering | Functie |
 | --- | --- | ---: | --- | --- |

@@ -86,8 +86,8 @@ Dit aangepaste concept brengt de belangrijkste inzichten uit beide testwaves sam
 Hieronder worden een render van het aangepaste concept en het bijbehorende storyboard weergegeven.
 
 <p align="left">
-  <img src="../img/render-definition.png" height="250">
-  <img src="../img/Storyboard2.jpg" height="250">
+  <img src="../img/render-definition.png" height="350">
+  <img src="../img/Storyboard2.jpg" height="350">
 </p>
 
 [← Discovery](discovery.md) · [Conclusie →](conclusie.md)   

@@ -6,7 +6,7 @@
 **⭐ Key Succes Criteria**
 | ID | Criterium | Source | Status |
 | --- | --- | --- | :---: |
-| 1.1 | De bank moet onbekenden op een laagdrempelige manier uitnodigen tot een gesprek, zonder dat een onderzoeker hen persoonlijk aanspreekt. | [Discovery](discovery.md), [Definition – Wave 1](definition.md) | ❌ |
+| 1.1 | De bank moet onbekenden op een laagdrempelige manier uitnodigen tot een gesprek, zonder dat een onderzoeker hen persoonlijk aanspreekt. | [Discovery](discovery.md)| ❌ |
 | 1.2 | De gespreksstarter moet helpen om een gesprek op gang te brengen en, indien nodig, verder te zetten. | [Definition – Wave 1](definition.md) | ⚠️ |
 | 1.3 | Het concept moet voldoende zichtbaar zijn om de aandacht van voorbijgangers te trekken. | [Definition – Wave 2](definition.md) | ⚠️ |
 | 1.4 | Het groene lichtsignaal moet voor voorbijgangers duidelijk maken dat iemand op de bank openstaat voor sociaal contact. | [Definition – Wave 2](definition.md) | ❌ |

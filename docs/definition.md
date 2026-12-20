@@ -1,8 +1,9 @@
 [← Terug naar hoofdpagina](../README.md)
 
 # Definition
-Max. 1000 woorden.    
-Maak voldoende gebruik van schematische/grafische weergaves en tabellen.
+Bij de start van Definition vertrok *The Social Bench* vanuit een bank met een geïntegreerde groene LED-strip. Het licht moest aangeven dat iemand openstaat voor een gesprek; de babbelknop kon bij een stilte een gespreksstarter voorlezen. Het storyboard hieronder toont de beoogde gebruikerservaring.
+![Storyboard 1](../img/Storyboard1.png)
+
 ## Doestellingen
 Tijdens de Definition-fase werd *The Social Bench* verder onderzocht om na te gaan hoe de bank een gesprek tussen onbekenden kan ondersteunen en hoe ze de aandacht van voorbijgangers kan trekken. De juryfeedback over de meerwaarde van de bank, de gespreksstarter en het gebruik zonder werkende technologie vormde hierbij een belangrijk aandachtspunt.
 
@@ -72,5 +73,8 @@ De twee testwaves leverden gerichte inzichten op voor de verdere ontwikkeling va
 5. **Geschikte publieke uitvoering:** comfort, plaatsing, onderhoud en bescherming tegen diefstal of vandalisme blijven belangrijke voorwaarden.
 
 Deze punten worden verder vertaald naar de [Design Requirements](design_requirements.md).
+
+Op basis van de inzichten uit Definition werd een alternatief uitgewerkt met een uitnodigende teddybeer centraal op de bank. De beer heeft een lichtdoorlatende behuizing die van binnenuit groen oplicht. Een babbelknop op de hand activeert een interactieve gespreksstarter via de speaker in de buik. Zo worden het lichtsignaal en een herkenbaar object gecombineerd.
+![Storyboard 2](../img/Storyboard2.png)
 
 [← Discovery](discovery.md) · [Conclusie →](conclusie.md)   

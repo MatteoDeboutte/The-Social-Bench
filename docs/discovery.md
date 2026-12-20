@@ -54,7 +54,7 @@ De interviews leverden vijf kerninzichten op:
 
 Op basis van deze inzichten werd de persona **Marie Peeters** (68 jaar, gepensioneerd, woont alleen in Brugge) opgesteld: zij wandelt graag alleen, staat open voor een spontane babbel, maar wil zeker weten dat ze niemand stoort en zelf kunnen kiezen tussen rust en gezelschap.
 
-![Persona Marie Peeters](../img/persona_marie_peeters.png)
+<img src="../img/persona_marie_peeters.png" width="600">
 
 ### 4. Enquête: intresse in sociaal contact, maar drempels blijven bestaan
 De enquête (N=23) bracht vier belangrijke inzichten naar voren:
@@ -75,7 +75,7 @@ De onderzoeken wijzen op drie centrale ontwerpprincipes:
 
 Vanuit deze inzichten ontstond het initiële concept The Social Bench: een interactieve zitbank die via groene en rode lichtsignalen de bereidheid tot contact zichtbaar maakt en met een conversation starter spontane gesprekken probeert te stimuleren.
 
-![Initieel concept The Social Bench](../img/discovery_concept_render.png)
+<img src="../img/discovery_concept_render.png" width="600">
 
 De belangrijkste inzichten uit Discovery werden vertaald naar initiële ontwerpeisen, met aandacht voor vrijwillige interactie, duidelijke sociale signalen, intuïtief gebruik, zitcomfort en respect voor persoonlijke grenzen. Deze vormen de basis voor de verdere ontwikkeling in Definition.Deze zijn terug te vinden in de [design requirements](design_requirements.md).
 

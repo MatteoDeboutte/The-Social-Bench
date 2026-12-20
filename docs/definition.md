@@ -23,7 +23,12 @@ De fase bestond uit twee testwaves. De eerste richtte zich op het gesprek zelf; 
 | :--- | :--- | :--- | :--- |
 | **Wave 1 – Gespreksstarters** | 17/11/2026 | N = 4 deelnemers; 18 passanten aangesproken | Test op een publieke bank in de Lange Steenstraat, Kortrijk. Gesprekken met een babbelknop en drie soorten gespreksstarters en korte nabevraging. |
 | **Wave 2A – Conceptbevraging** | November 2026 | N = 23 respondenten | Digitale enquête waarin vijf principes op een schaal van 1 tot 5 werden beoordeeld: lichtsignalen, interactief display, projectie, geluid en uitnodigend object. |
-| **Wave 2B – Visuele observatie** | 03/12/2026 | N = 80 passanten (40 per opstelling) | Vergelijking van een lasergesneden houten teddybeer en een groene LED-strip op een publieke bank nabij het winkelcentrum in Kortrijk. |
+| **Wave 2B – Visuele observatie** | 03/12/2026 | N = 80 passanten (40 per opstelling) | Vergelijking van een lasergesneden houten teddybeer en een groene LED-strip op een publieke bank nabij het winkelcentrum in Kortrijk. De twee eenvoudige prototypes zijn te zien op de afbeeldingen hieronder. |
+
+<p align="center">
+  <img src="../img/Wave2-beer.jpeg" width="45%">
+  <img src="../img/Wave2-led.jpeg" width="45%">
+</p>
 
 ### Wave 1: Gespreksstarters
 
@@ -33,7 +38,7 @@ Deelnemers werden uitgenodigd om naast een onderzoeker op een publieke zitbank p
 
 De conceptbevraging werd gebruikt om twee principes te selecteren voor een observatietest. Daarna werden een **2D-teddybeer uit lasergesneden hout met drukknop** en een **groene LED-strip** afzonderlijk op een publieke zitbank geplaatst. Per opstelling werd geregistreerd hoeveel van de 40 passanten zichtbaar aandacht toonden.
 
-*De volledige protocollen en rapporten zijn terug te vinden in de [Bijlagen](bijlagen.md).
+De protocollen en rapporten zijn terug te vinden in de [Bijlagen](bijlagen.md).
 
 ## Resultaten
 ### 1. Wave 1: gespreksstarters ondersteunen het gesprek
@@ -62,6 +67,8 @@ In de enquête kregen **lichtsignalen** de meeste positieve beoordelingen (13/23
 Tijdens de observatie trok de LED-strip **15 procent meer zichtbare aandacht** dan de teddybeer. Dit ondersteunt de keuze om lichtsignalen verder te onderzoeken, eventueel in combinatie met een uitnodigend object.
 
 **Conclusie Wave 2:** de LED-strip viel onder deze omstandigheden vaker op. De test toont niet aan of voorbijgangers de betekenis van het groene licht begrepen of daardoor meer bereid waren tot sociaal contact.
+
+De protocollen en rapporten zijn terug te vinden in de [Bijlagen](bijlagen.md).
 
 ## Conclusies & implicaties
 De twee testwaves leverden gerichte inzichten op voor de verdere ontwikkeling van *The Social Bench*. De belangrijkste ontwerpbeslissingen en aandachtspunten zijn:

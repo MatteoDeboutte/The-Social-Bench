@@ -75,6 +75,6 @@ De twee testwaves leverden gerichte inzichten op voor de verdere ontwikkeling va
 Deze punten worden verder vertaald naar de [Design Requirements](design_requirements.md).
 
 Op basis van de inzichten uit Definition werd een alternatief uitgewerkt met een uitnodigende teddybeer centraal op de bank. De beer heeft een lichtdoorlatende behuizing die van binnenuit groen oplicht. Een babbelknop op de hand activeert een interactieve gespreksstarter via de speaker in de buik. Zo worden het lichtsignaal en een herkenbaar object gecombineerd.
-<img src="../img/Storyboard2_jpg" width="400">
+<img src="../img/Storyboard2.jpg" width="400">
 
 [← Discovery](discovery.md) · [Conclusie →](conclusie.md)   

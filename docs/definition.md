@@ -2,6 +2,7 @@
 
 # Definition
 Bij de start van Definition vertrok *The Social Bench* vanuit een bank met een geïntegreerde groene LED-strip. Het licht moest aangeven dat iemand openstaat voor een gesprek; de babbelknop kon bij een stilte een gespreksstarter voorlezen. Het storyboard hieronder toont de beoogde gebruikerservaring.
+
 <img src="../img/Storyboard1.png" width="600">
 
 ## Doestellingen
@@ -68,17 +69,23 @@ Tijdens de observatie trok de LED-strip **15 procent meer zichtbare aandacht** d
 De protocollen en rapporten zijn terug te vinden in de [Bijlagen](bijlagen.md).
 
 ## Conclusies & implicaties
-De twee testwaves leverden gerichte inzichten op voor de verdere ontwikkeling van *The Social Bench*. De belangrijkste ontwerpbeslissingen en aandachtspunten zijn:
+Uit de resultaten van de twee testwaves werden verschillende inzichten gehaald die richting geven aan de verdere ontwikkeling van *The Social Bench*. De belangrijkste ontwerpbeslissingen zijn:
 
-1. **Gespreksstarters als hulpmiddel:** de babbelknop moet een gesprek kunnen starten of ondersteunen, zonder het natuurlijke verloop voortdurend te onderbreken.
-2. **Afwisselende inhoud:** interactieve opdrachten krijgen voorrang in verdere uitwerking, met standaardvragen en dilemma's als aanvulling.
-3. **Vrijwillig en individueel gebruik:** de bank moet ook bruikbaar en aangenaam zijn wanneer niemand anders plaatsneemt.
-4. **Duidelijke en zichtbare werking:** lichtsignalen vormen een veelbelovend aandachtselement; de betekenis en bediening moeten nog zonder uitleg getest worden.
-5. **Geschikte publieke uitvoering:** comfort, plaatsing, onderhoud en bescherming tegen diefstal of vandalisme blijven belangrijke voorwaarden.
+1. **Gespreksstarters als ondersteuning**: uit Wave 1 bleek dat gespreksstarters kunnen helpen om een gesprek op gang te brengen en te onderhouden. De babbelknop wordt daarom behouden als hulpmiddel, vooral wanneer een gesprek moeilijk op gang komt of stilvalt.
 
-Deze punten worden verder vertaald naar de [Design Requirements](design_requirements.md).
+2. **Voorkeur voor interactieve gespreksstarters**: tijdens de testen lokten interactieve gespreksstarters de meeste interactie uit. Daarom wordt gekozen voor een gevarieerde vragenbank met de nadruk op interactieve gespreksstarters, aangevuld met standaardvragen en dilemma's.
 
-Op basis van de inzichten uit Definition werd een alternatief uitgewerkt met een uitnodigende teddybeer centraal op de bank. De beer heeft een lichtdoorlatende behuizing die van binnenuit groen oplicht. Een babbelknop op de hand activeert een interactieve gespreksstarter via de speaker in de buik. Zo worden het lichtsignaal en een herkenbaar object gecombineerd.
-<img src="../img/Storyboard2.jpg" width="600">
+3. **Combinatie van lichtsignalen en een uitnodigend object**: uit Wave 2 bleek dat de groene LED-strip meer zichtbare aandacht trok dan het teddybeerprototype. Daarnaast werden beide principes positief beoordeeld in de conceptbevraging. Daarom werd besloten om het lichtsignaal en het uitnodigende object te combineren in één ontwerp.
+
+Deze ontwerpbeslissingen vormen de basis voor de verdere uitwerking en worden opgenomen in de [Design requirements](design_requirements.md).
+
+Ter afronding van de Definition-fase werd het oorspronkelijke concept met de geïntegreerde LED-strip verder ontwikkeld tot een ontwerp met een teddybeer centraal op de bank. De beer heeft een lichtdoorlatende behuizing die  groen oplicht om aan te geven dat iemand openstaat voor sociaal contact. Een fysieke drukknop op de hand activeert een interactieve gespreksstarter, die via een geïntegreerde speaker in de buik wordt voorgelezen.
+
+Dit aangepaste concept brengt de belangrijkste inzichten uit beide testwaves samen en vormt de basis voor de verdere technische uitwerking.
+
+<p align="left">
+  <img src="..img/render-definition.png" width="50%>
+  <img src="..img/Storyboard2.jpg" width="50%">
+</p>
 
 [← Discovery](discovery.md) · [Conclusie →](conclusie.md)   

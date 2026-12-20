@@ -2,7 +2,7 @@
 
 # Definition
 Bij de start van Definition vertrok *The Social Bench* vanuit een bank met een geïntegreerde groene LED-strip. Het licht moest aangeven dat iemand openstaat voor een gesprek; de babbelknop kon bij een stilte een gespreksstarter voorlezen. Het storyboard hieronder toont de beoogde gebruikerservaring.
-<img src="../img/Storyboard1.jpg" width="600">
+<img src="../img/Storyboard1.png" width="600">
 
 ## Doestellingen
 Tijdens de Definition-fase werd *The Social Bench* verder onderzocht om na te gaan hoe de bank een gesprek tussen onbekenden kan ondersteunen en hoe ze de aandacht van voorbijgangers kan trekken. De juryfeedback over de meerwaarde van de bank, de gespreksstarter en het gebruik zonder werkende technologie vormde hierbij een belangrijk aandachtspunt.
@@ -26,8 +26,8 @@ De fase bestond uit twee testwaves. De eerste richtte zich op het gesprek zelf; 
 | **Wave 2B – Visuele observatie** | 03/12/2026 | N = 80 passanten (40 per opstelling) | Vergelijking van een lasergesneden houten teddybeer en een groene LED-strip op een publieke bank nabij het winkelcentrum in Kortrijk. De twee eenvoudige prototypes zijn te zien op de afbeeldingen hieronder. |
 
 <p align="center">
-  <img src="../img/Wave2-beer.jpeg" width="45%">
-  <img src="../img/Wave2-led.jpeg" width="45%">
+  <img src="../img/Wave2-beer.jpeg" height="250%">
+  <img src="../img/Wave2-led.jpeg" height="250%">
 </p>
 
 ### Wave 1: Gespreksstarters

@@ -4,7 +4,7 @@
 
 Voor het ontwerp van **The Social Bench** volgen we het Double Diamond proces. In het eerste semester doorliepen we de eerste twee fasen — **Discovery** en **Definition** — om van een maatschappelijk probleem tot een onderbouwd *Proof of Concept* te komen. Daarbij hanteren we het principe *design like you're right, test like you're wrong*: ontwerpideeën worden kritisch onderzocht en de belangrijkste inzichten worden vertaald naar concrete ontwerpeisen in het [Product Requirements Document](design_requirements.md).
 
-<img src="img/doublediament.jpg">
+<img src="../img/doublediament.jpg">
 
 ## Fase 1: Discovery (september – oktober)
 

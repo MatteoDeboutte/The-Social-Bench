@@ -35,7 +35,7 @@ Op basis van de resultaten werd het concept verder uitgewerkt tot een **teddybee
 10. [Bijlagen](./docs/bijlagen.md)
 11. [Licentie](/docs/licentie.md)
 
-<sub>
+Bronnen:
 • De Witte, J., Heylen, L., Schepers, W., Gryp, D., Häussermann, F., De Donder, L., & Van Regenmortel, T. (2024). *Eenzaamheid in Vlaanderen: Deel 1. Ruimte maken voor verbondenheid. Eenzaamheid en de buurt.* https://eenzaamheidendebuurt.be/wp-content/uploads/2024/12/Eenzaamheid-in-Vlaanderen.-Deel-1.-Plaats-maken-voor-verbondenheid.pdf
 
 • KU Leuven. (2024). *Eenzaamheidssurvey in Vlaanderen: ook een 'Goeiendag' doet ertoe.* https://nieuws.kuleuven.be/nl/2024/eenzaamheidssurvey-in-vlaanderen-ook-een-goeiendag-doet-ertoe
@@ -43,5 +43,3 @@ Op basis van de resultaten werd het concept verder uitgewerkt tot een **teddybee
 • National Geographic. (z.d.). *Praten met onbekenden is goed voor je.* https://www.nationalgeographic.nl/wetenschap/a45765380/praten-met-onbekenden-is-goed-voor-je
 
 • Quest. (2022). *Praten met een vreemdeling: dat vinden we hartstikke ongemakkelijk.* https://www.quest.nl/mens/psychologie/a40817023/praten-met-een-vreemdeling-dat-vinden-we-hartstikke-ongemakkelijk/
-
-</sub>

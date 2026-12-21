@@ -8,7 +8,7 @@
 
 
 ## Samenvatting
-Een gesprek beginnen met een onbekende in de publieke ruimte is niet altijd vanzelfsprekend. Mensen weten vaak niet of de ander openstaat voor contact en kunnen onzeker zijn over hoe ze een gesprek moeten starten (Quest, 2022; National Geographic, z.d.). Tegelijk kunnen korte, alledaagse contacten bijdragen aan een gevoel van verbondenheid (De Witte et al., 2024; KU Leuven, 2024).*The Social Bench* onderzoekt hoe een publieke zitbank deze drempel kan verlagen.
+Een gesprek beginnen met een onbekende in de publieke ruimte is niet altijd vanzelfsprekend. Mensen weten vaak niet of de ander openstaat voor contact en kunnen onzeker zijn over hoe ze een gesprek moeten starten (Quest, 2022; National Geographic, z.d.). Tegelijk kunnen korte, alledaagse contacten bijdragen aan een gevoel van verbondenheid (De Witte et al., 2024; KU Leuven, 2024). *The Social Bench* onderzoekt hoe een publieke zitbank deze drempel kan verlagen.
 
 Tijdens de **Discovery-fase** werden literatuuronderzoek (6 bronnen), een benchmarkanalyse (14 producten), verkennende interviews (N=3) en een enquête (N=23) uitgevoerd. Deze inzichten vormden de basis voor een eerste concept met een geïntegreerde groene LED-strip en een babbelknop.
 
